@@ -16,7 +16,6 @@ Run the app locally and select **Load demo content** to explore the sample works
 ---
 
 
-![Notes workspace with the Getting Started page](docs/preview.png)
 ### Features
 
 - **Local-first persistence** — workspaces, pages, and snapshots stored in IndexedDB via Dexie
