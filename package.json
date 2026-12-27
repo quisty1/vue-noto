@@ -92,5 +92,6 @@
     "*.{json,md,scss,css,yml,yaml,html}": [
       "prettier --write"
     ]
-  }
+  },
+  "packageManager": "npm@11.19.0"
 }

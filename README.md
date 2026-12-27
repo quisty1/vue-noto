@@ -12,10 +12,12 @@
 
 **Local-first notes and documents workspace** — hierarchical pages, rich editing, favorites, trash, snapshots, and portable JSON/Markdown export. Data stays in your browser (IndexedDB) until you choose to export.
 
-Run the app locally with the instructions below. Use the [screenshot guide](docs/screenshots/README.md) to capture the workspace states.
+Run the app locally and select **Load demo content** to explore the sample workspace.
 
 ---
 
+
+![Notes workspace with the Getting Started page](docs/preview.png)
 ### Features
 
 - **Local-first persistence** — workspaces, pages, and snapshots stored in IndexedDB via Dexie
