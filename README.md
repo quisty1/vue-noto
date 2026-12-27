@@ -5,7 +5,6 @@
 ## English
 
 [![CI](https://github.com/quisty1/vue-noto/actions/workflows/ci.yml/badge.svg)](https://github.com/quisty1/vue-noto/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.8-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Vue](https://img.shields.io/badge/Vue-3.5-42b883?logo=vuedotjs&logoColor=white)](https://vuejs.org/)
 [![Playwright](https://img.shields.io/badge/E2E-Playwright-2EAD33?logo=playwright&logoColor=white)](https://playwright.dev/)
@@ -231,12 +230,6 @@ _No fabricated Lighthouse scores are claimed in this README. Measure locally or 
 
 See [CONTRIBUTING.md](./CONTRIBUTING.md) and [CODE_OF_CONDUCT.md](./CODE_OF_CONDUCT.md). Architecture details: [ARCHITECTURE.md](./ARCHITECTURE.md).
 
----
-
-### License
-
-[MIT](./LICENSE) © 2026 Noto Contributors
-
 ## Русский
 
 Локальное рабочее пространство для заметок и документов. В нём есть дерево страниц, редактор TipTap, поиск, избранное, корзина и снимки версий. Данные хранятся в IndexedDB текущего браузера. Экспортируйте резервную копию перед очисткой данных сайта или переносом на другое устройство.
@@ -254,4 +247,4 @@ npm run dev
 
 ### Устройство и проверки
 
-Vue 3, TypeScript и Vite; Dexie для IndexedDB, Pinia для состояния UI, TanStack Query для запросов к локальным репозиториям. Слои и потоки данных описаны в [ARCHITECTURE.md](ARCHITECTURE.md). Используйте `npm run typecheck`, `npm test`, `npm run build` и `npm run test:e2e`; для Playwright нужно предварительно установить браузеры. Лицензия — [MIT](LICENSE).
+Vue 3, TypeScript и Vite; Dexie для IndexedDB, Pinia для состояния UI, TanStack Query для запросов к локальным репозиториям. Слои и потоки данных описаны в [ARCHITECTURE.md](ARCHITECTURE.md). Используйте `npm run typecheck`, `npm test`, `npm run build` и `npm run test:e2e`; для Playwright нужно предварительно установить браузеры.

@@ -87,7 +87,3 @@ Use the GitHub issue templates under `.github/ISSUE_TEMPLATE/`. Include:
 - Expected vs actual behavior
 - Browser / OS
 - Whether data was exported / imported
-
-## License
-
-By contributing, you agree that your contributions are licensed under the [MIT License](./LICENSE).
