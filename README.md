@@ -5,7 +5,6 @@
 ## English
 
 [![CI](https://github.com/quisty1/vue-noto/actions/workflows/ci.yml/badge.svg)](https://github.com/quisty1/vue-noto/actions/workflows/ci.yml)
-[![Deploy](https://github.com/quisty1/vue-noto/actions/workflows/deploy.yml/badge.svg)](https://github.com/quisty1/vue-noto/actions/workflows/deploy.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.8-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Vue](https://img.shields.io/badge/Vue-3.5-42b883?logo=vuedotjs&logoColor=white)](https://vuejs.org/)
@@ -94,7 +93,7 @@ src/
 e2e/             # Playwright end-to-end specs
 docs/            # documentation assets (screenshots guide)
 .storybook/      # Storybook for shared UI
-.github/         # CI, deploy, issue/PR templates
+.github/         # CI, issue/PR templates
 ```
 
 ---
@@ -110,7 +109,7 @@ docs/            # documentation assets (screenshots guide)
 | i18n         | vue-i18n (EN / RU)                                    |
 | Testing      | Vitest + Vue Test Utils, Playwright                   |
 | Quality      | ESLint, Prettier, Husky, commitlint, Storybook        |
-| Delivery     | Docker (nginx), GitHub Actions, GitHub Pages          |
+| Delivery     | Docker (nginx), GitHub Actions                        |
 
 ---
 
@@ -198,10 +197,9 @@ _No fabricated Lighthouse scores are claimed in this README. Measure locally or 
 
 ---
 
-### CI / CD
+### Continuous integration
 
 - **CI** ([`.github/workflows/ci.yml`](./.github/workflows/ci.yml)): lint, typecheck, unit tests with coverage, production build, Storybook build, Playwright E2E
-- **Deploy** ([`.github/workflows/deploy.yml`](./.github/workflows/deploy.yml)): publishes `dist` to GitHub Pages after a successful CI run on `main`/`master`
 - **Dependabot** keeps npm and Actions dependencies current
 
 ---
